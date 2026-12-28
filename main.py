@@ -6,7 +6,7 @@ from discord.ext import commands
 create_room_id = #yourChannelIDHere
 
 intents = discord.Intents.default()
-intents.voice_states = Truemk
+intents.voice_states = True
 intents.members = True
 
 bot = commands.Bot(command_prefix=";", intents=intents)
